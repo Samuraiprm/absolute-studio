@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>ABSOLUTE — Видеопродакшен</title>
+    <meta name="description" content="ABSOLUTE — профессиональный видеопродакшен в Перми. Создаём видео, которые работают.">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-line"></div>
+            <span class="preloader-text">ABSOLUTE</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">ABSOLUTE</span>
+                <span class="logo-dot"></span>
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link" data-text="О нас">О нас</a>
+                <a href="#services" class="nav-link" data-text="Услуги">Услуги</a>
+                <a href="#portfolio" class="nav-link" data-text="Работы">Работы</a>
+                <a href="#contact" class="nav-link" data-text="Контакты">Контакты</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#about" class="mobile-link">О нас</a>
+            <a href="#services" class="mobile-link">Услуги</a>
+            <a href="#portfolio" class="mobile-link">Работы</a>
+            <a href="#contact" class="mobile-link">Контакты</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <video autoplay muted loop playsinline>
+                <source src="hero.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-label">
+                <span class="label-line"></span>
+                <span>Видеопродакшен • Пермь</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line"><span>Создаём</span></span>
+                <span class="title-line"><span>видео,</span></span>
+                <span class="title-line"><span>которые <em>работают</em></span></span>
+            </h1>
+            <p class="hero-sub">Рекламные ролики, контент для соцсетей, имиджевое видео</p>
+            <div class="hero-cta">
+                <a href="#portfolio" class="btn-primary">
+                    <span>Смотреть работы</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn-outline">Обсудить проект</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-num" data-count="150">0</span>
+                <span class="stat-plus">+</span>
+                <span class="stat-label">Проектов</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num" data-count="8">0</span>
+                <span class="stat-label">Лет опыта</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num" data-count="50">0</span>
+                <span class="stat-plus">+</span>
+                <span class="stat-label">Клиентов</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left">
+                    <span class="section-label">01 / О нас</span>
+                    <h2 class="section-title">Мы — команда, которая превращает идеи в <span class="text-accent">видеоистории</span></h2>
+                </div>
+                <div class="about-right">
+                    <p class="about-text">ABSOLUTE — это студия видеопродакшена, которая создаёт контент, вызывающий эмоции и приносящий результат. Мы берём на себя весь процесс: от концепции и сценария до монтажа и финального релиза.</p>
+                    <p class="about-text">Наш подход — каждое видео должно работать на бизнес-цели клиента. Мы не просто снимаем красивые кадры, мы создаём инструменты для продвижения.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polygon points="5 3 19 12 5 21 5 3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Полный цикл</h4>
+                                <p>От идеи до готового видео</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 6v6l4 2"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Быстрые сроки</h4>
+                                <p>Оперативная реализация</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-content">
+                <span>Видеосъёмка</span>
+                <span class="marquee-dot">●</span>
+                <span>Монтаж</span>
+                <span class="marquee-dot">●</span>
+                <span>Цветокоррекция</span>
+                <span class="marquee-dot">●</span>
+                <span>Анимация</span>
+                <span class="marquee-dot">●</span>
+                <span>Звуковой дизайн</span>
+                <span class="marquee-dot">●</span>
+                <span>Видеосъёмка</span>
+                <span class="marquee-dot">●</span>
+                <span>Монтаж</span>
+                <span class="marquee-dot">●</span>
+                <span>Цветокоррекция</span>
+                <span class="marquee-dot">●</span>
+                <span>Анимация</span>
+                <span class="marquee-dot">●</span>
+                <span>Звуковой дизайн</span>
+                <span class="marquee-dot">●</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="services-header">
+                <span class="section-label">02 / Услуги</span>
+                <h2 class="section-title">Что мы делаем</h2>
+            </div>
+            <div class="services-list">
+                <div class="service-item" data-index="01">
+                    <div class="service-num">01</div>
+                    <div class="service-content">
+                        <h3>Видеосъёмка</h3>
+                        <p>Рекламные и имиджевые ролики, контент для соцсетей, интервью, бренд-видео и lifestyle-съёмка. Берём на себя весь процесс от идеи до финального кадра.</p>
+                    </div>
+                    <div class="service-tags">
+                        <span>Ролики</span>
+                        <span>Соцсети</span>
+                        <span>Интервью</span>
+                        <span>Backstage</span>
+                    </div>
+                    <div class="service-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="service-item" data-index="02">
+                    <div class="service-num">02</div>
+                    <div class="service-content">
+                        <h3>Монтаж и постпродакшн</h3>
+                        <p>Монтируем материал в цельную историю с нужным ритмом и смыслом. Цветокоррекция, работа со звуком, титры и графические элементы.</p>
+                    </div>
+                    <div class="service-tags">
+                        <span>Монтаж</span>
+                        <span>Цвет</span>
+                        <span>Звук</span>
+                        <span>Графика</span>
+                    </div>
+                    <div class="service-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="service-item" data-index="03">
+                    <div class="service-num">03</div>
+                    <div class="service-content">
+                        <h3>Контент для соцсетей</h3>
+                        <p>Создаём контент, который вирусится. Reels, Shorts, TikTok — форматы, которые приносят охваты и вовлечение.</p>
+                    </div>
+                    <div class="service-tags">
+                        <span>Reels</span>
+                        <span>Shorts</span>
+                        <span>TikTok</span>
+                        <span>VK Клипы</span>
+                    </div>
+                    <div class="service-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="portfolio-header">
+                <span class="section-label">03 / Работы</span>
+                <h2 class="section-title">Избранное</h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item portfolio-item--large">
+                    <a href="https://vimeo.com/1078394414" target="_blank" class="portfolio-link">
+                        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&q=80')"></div>
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Рекламный ролик</span>
+                            <h3>Абсолют Промо</h3>
+                            <div class="portfolio-play">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon points="5 3 19 12 5 21 5 3"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item">
+                    <a href="https://vimeo.com/1079190444" target="_blank" class="portfolio-link">
+                        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&q=80')"></div>
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Имиджевый ролик</span>
+                            <h3>Бренд-видео</h3>
+                            <div class="portfolio-play">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon points="5 3 19 12 5 21 5 3"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item">
+                    <a href="https://vimeo.com/1078391608" target="_blank" class="portfolio-link">
+                        <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1536240478700-b869070f9279?w=800&q=80')"></div>
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Контент для соцсетей</span>
+                            <h3>Social Content</h3>
+                            <div class="portfolio-play">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon points="5 3 19 12 5 21 5 3"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="portfolio-cta">
+                <a href="https://vk.com/permvideo59" target="_blank" class="btn-outline">
+                    <span>Все работы</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <span class="section-label">Готовы обсудить проект?</span>
+                <h2 class="cta-title">Давайте создадим что-то <span class="text-accent">крутое</span> вместе</h2>
+                <a href="#contact" class="btn-primary btn-large">
+                    <span>Связаться с нами</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <span class="section-label">04 / Контакты</span>
+                    <h2 class="section-title">Свяжитесь с нами</h2>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-label">Адрес</span>
+                            <p>г. Пермь, ул. Куйбышева, 95Б<br>GREEN Plaza, 10 этаж</p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:slobodinsm@gmail.com">slobodinsm@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Соцсети</span>
+                            <div class="social-links">
+                                <a href="https://vk.com/permvideo59" target="_blank" class="social-link">
+                                    <span>VK</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder=" " required>
+                            <label for="name">Имя</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder=" " required>
+                            <label for="email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder=" ">
+                            <label for="phone">Телефон</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder=" " required></textarea>
+                            <label for="message">Сообщение</label>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">
+                            <span>Отправить</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-text">ABSOLUTE</span>
+                    <span class="logo-dot"></span>
+                </div>
+                <p class="footer-tagline">Профессиональный видеопродакшен в Перми</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ABSOLUTE Studio. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="https://vk.com/permvideo59" target="_blank">VK</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
