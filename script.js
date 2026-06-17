@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // ===== Reveal on Scroll =====
-    var revealElements = document.querySelectorAll('.about-left, .about-right, .service-item, .portfolio-item, .contact-left, .contact-right, .cta-content');
+    var revealElements = document.querySelectorAll('.about-left, .about-right, .service-item, .portfolio-item, .contact-content, .cta-content');
     revealElements.forEach(function (el) {
         el.classList.add('reveal');
     });
@@ -134,62 +134,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     revealOnScroll();
     setTimeout(revealOnScroll, 100);
-
-    // ===== Contact Form =====
-    var contactForm = document.getElementById('contactForm');
-    if (contactForm) {
-        contactForm.addEventListener('submit', function (e) {
-            e.preventDefault();
-
-            var data = {
-                name: document.getElementById('name').value,
-                email: document.getElementById('email').value,
-                phone: document.getElementById('phone').value,
-                message: document.getElementById('message').value
-            };
-
-            var btn = contactForm.querySelector('button[type="submit"]');
-            var originalHTML = btn.innerHTML;
-            btn.innerHTML = '<span>Отправка...</span>';
-            btn.disabled = true;
-
-            fetch('send-email.php', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(data)
-            })
-            .then(function (response) {
-                if (response.ok) {
-                    showNotification('Заявка отправлена! Мы свяжемся с вами.', 'success');
-                    contactForm.reset();
-                } else {
-                    showNotification('Ошибка отправки. Попробуйте ещё раз.', 'error');
-                }
-            })
-            .catch(function () {
-                showNotification('Ошибка отправки. Попробуйте ещё раз.', 'error');
-            })
-            .finally(function () {
-                btn.innerHTML = originalHTML;
-                btn.disabled = false;
-            });
-        });
-    }
-
-    function showNotification(message, type) {
-        var notification = document.createElement('div');
-        notification.style.cssText = 'position:fixed;bottom:30px;right:30px;padding:16px 24px;background:' + (type === 'success' ? 'var(--accent)' : '#ff4757') + ';color:' + (type === 'success' ? 'var(--bg)' : '#fff') + ';border-radius:12px;font-weight:500;z-index:10000;animation:slideIn 0.3s ease';
-        notification.textContent = message;
-        document.body.appendChild(notification);
-
-        setTimeout(function () {
-            notification.style.opacity = '0';
-            notification.style.transition = 'opacity 0.3s ease';
-            setTimeout(function () {
-                notification.remove();
-            }, 300);
-        }, 3000);
-    }
 
     // ===== Active Nav Link =====
     var sections = document.querySelectorAll('section[id]');
